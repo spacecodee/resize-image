@@ -1,6 +1,10 @@
 # Carpetas del proyecto
-img-to-resize/
-resized-img/
+img-to-resize/*.jpg
+img-to-resize/*.heic
+img-to-resize/*.png
+img-to-resize/*.webp
+img-to-resize/*.jpeg
+resized-img/*.jpg
 
 # Entorno virtual
 venv/
